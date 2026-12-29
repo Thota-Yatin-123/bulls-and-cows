@@ -1,38 +1,45 @@
 # Bulls and Cows
 
-A Python implementation of the classic **Bulls and Cows** number guessing game where players must deduce a secret 4-digit number using Bulls and Cows hints.
+A command-line Python implementation of the number-deduction game Bulls and Cows.
 
-## About
+The game generates a secret four-digit number with unique digits. Guess the number using feedback after each valid attempt.
 
-This project was built while learning Python to practice problem-solving, functions, loops, input validation, and game logic. The program generates a random 4-digit number with unique digits, and after each guess, it reports the number of Bulls (correct digit in the correct position) and Cows (correct digit in the wrong position).
+## Rules
 
-## Features
+- The secret contains exactly four unique digits.
+- The first digit cannot be zero.
+- Guesses must also contain exactly four unique digits and cannot start with zero.
+- A **Bull** is a digit in the correct position.
+- A **Cow** is a digit in the secret number but in a different position.
 
-- Generates a random 4-digit number
-- Ensures all digits are unique
-- Prevents numbers from starting with 0
-- Validates user input
-- Counts Bulls (correct digit and position)
-- Counts Cows (correct digit, wrong position)
-- Displays the total number of attempts taken to guess the correct number
-- Simple command-line interface
+The game ends when the secret number is guessed correctly.
 
-## Tech Used
+## Requirements
 
 - Python 3
 
-## What I Learned
+## Run
 
-Through this project, I practiced:
+```bash
+git clone https://github.com/Thota-Yatin-123/bulls-and-cows.git
+cd bulls-and-cows
+python3 BullsAndCows.py
+```
 
-- Writing and organizing code using functions
-- Working with loops and conditional statements
-- Validating user input
-- Using sets to detect duplicate digits
-- Generating random numbers with unique values
-- Comparing strings and characters using indexing
-- Building the logic behind a classic guessing game
-- Breaking a larger problem into smaller, manageable functions
+## Concepts Practised
+
+- Breaking game logic into functions
+- Random selection of unique digits with `random.sample()`
+- Sets for checking duplicate digits
+- String indexing and comparison
+- Loops, conditionals, and input validation
+- Counting attempts and displaying feedback
+
+## Current Limitations
+
+- Input is validated for length, numeric characters, leading zero, and repeated digits.
+- The program expects interactive text input; there is no graphical interface or difficulty setting.
+- The game runs in the terminal and does not save scores between sessions.
 
 ## Author
 
